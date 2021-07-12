@@ -2,6 +2,7 @@
 
 ![](https://i.imgur.com/JLWY9B5.png)
 
+
 ```
 ## Playbook: Command and Scripting Interpreter
 
@@ -15,11 +16,10 @@
 |        |              |                |                    |           |                      |
 
 
-```
+
 (P) Preparation
   
  
-```
   
 Assign steps to individuals or teams to work concurrently, when possible; this playbook is not purely sequential. Use your best judgment.
 
